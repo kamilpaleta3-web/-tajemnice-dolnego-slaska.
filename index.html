@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tajemnice Dolnego Śląska – historie, miejsca, podziemia i zagadki regionu. Odkrywaj przeszłość z ciekawością i krytycznym spojrzeniem.">
+  <meta name="theme-color" content="#101416">
+  <title>Tajemnice Dolnego Śląska | Historie, miejsca, zagadki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#start" aria-label="Tajemnice Dolnego Śląska – strona główna">
+      <span class="brand-mark">TS</span><span>TAJEMNICE <b>DOLNEGO ŚLĄSKA</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Nawigacja główna">
+      <a href="#miejsca">Miejsca</a><a href="#historie">Historie</a><a href="#odkrywaj">Odkrywaj</a><a class="nav-cta" href="#newsletter">Bądź na bieżąco</a>
+    </nav>
+  </header>
+
+  <main id="start">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> HISTORIE Z KRAINY TAJEMNIC</p>
+        <h1>Tu każda ruina<br>ma <em>swoją historię.</em></h1>
+        <p class="hero-lead">Zamki, podziemia, zapomniane miejsca i opowieści, które wciąż czekają na odkrycie. Ruszaj z nami śladami tajemnic Dolnego Śląska.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#miejsca">Odkrywaj region <span>↗</span></a><a class="text-link" href="#historie">Poznaj nasze historie ↓</a></div>
+      </div>
+      <div class="hero-note">DOLNY ŚLĄSK · POLSKA</div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div><p class="eyebrow dark">WIĘCEJ NIŻ LEGENDY</p><h2>Odkrywaj. Pytaj.<br><em>Sprawdzaj źródła.</em></h2></div>
+      <p class="intro-copy">Dolny Śląsk to region pełen niezwykłych krajobrazów, wielowarstwowej historii i miejsc, które pobudzają wyobraźnię. Oddzielamy udokumentowane fakty od hipotez i lokalnych opowieści.</p>
+    </section>
+
+    <section class="feature-section" id="miejsca">
+      <div class="section-wrap section-heading"><div><p class="eyebrow">RUSZ W TEREN</p><h2>Miejsca, które <em>intrygują</em></h2></div><p>Na początek kilka kierunków do odkrywania. Każde miejsce zasługuje na własną, rzetelnie przygotowaną historię.</p></div>
+      <div class="cards section-wrap">
+        <article class="place-card place-one"><div class="card-top"><span>01 / ZAMKI</span><span>↗</span></div><div class="card-bottom"><h3>Ślady dawnych epok</h3><p>Warownie, pałace i architektura, która pamięta zmienne losy regionu.</p></div></article>
+        <article class="place-card place-two"><div class="card-top"><span>02 / PODZIEMIA</span><span>↗</span></div><div class="card-bottom"><h3>To, co ukryte pod ziemią</h3><p>Sztolnie, schrony i podziemne obiekty – historia wymagająca dokumentów i ostrożności.</p></div></article>
+        <article class="place-card place-three"><div class="card-top"><span>03 / ZAPOMNIANE</span><span>↗</span></div><div class="card-bottom"><h3>Miejsca poza szlakiem</h3><p>Ruiny, dawne osady i ślady codziennego życia sprzed lat.</p></div></article>
+      </div>
+    </section>
+
+    <section class="story-section section-wrap" id="historie">
+      <div class="story-image" role="img" aria-label="Mroczny górski krajobraz Dolnego Śląska"></div>
+      <div class="story-copy"><p class="eyebrow dark">NASZA ZASADA</p><h2>Fakty mają znaczenie.<br><em>Tajemnica zostaje.</em></h2><p>Nie każda opowieść jest potwierdzonym wydarzeniem. Dlatego w naszych materiałach będziemy jasno oznaczać źródła, relacje świadków, przypuszczenia i legendy.</p><a class="button button-dark" href="#odkrywaj">Jak odkrywamy historie ↗</a></div>
+    </section>
+
+    <section class="discover" id="odkrywaj"><div class="section-wrap discover-inner"><p class="eyebrow">ZACZNIJ SWOJĄ WYPRAWĘ</p><h2>Dolny Śląsk skrywa<br><em>więcej, niż myślisz.</em></h2><p>Wracaj po nowe opowieści, materiały terenowe i historie regionu.</p><a class="button button-primary" href="#newsletter">Dołącz do odkrywców ↗</a></div></section>
+
+    <section class="newsletter section-wrap" id="newsletter"><div><p class="eyebrow dark">ZOSTAŃMY W KONTAKCIE</p><h2>Nie przegap kolejnej<br><em>historii.</em></h2><p>Wkrótce uruchomimy newsletter. Obserwuj również nasze materiały w mediach społecznościowych.</p></div><a class="button button-dark" href="https://www.tiktok.com/@kamilpaleta291" target="_blank" rel="noopener noreferrer">Obserwuj na TikToku ↗</a></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#start"><span class="brand-mark">TS</span><span>TAJEMNICE <b>DOLNEGO ŚLĄSKA</b></span></a><p>Historie regionu. Fakty, źródła i tajemnice.</p><small>© <span id="year"></span> Tajemnice Dolnego Śląska. Materiały publikujemy z poszanowaniem historii i dziedzictwa.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
