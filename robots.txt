@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kamilpaleta3-web.github.io/-tajemnice-dolnego-slaska./sitemap.xml
+Sitemap: https://kamilpaleta3-web.github.io/-tajemnice-dolnego-slaska./sitemap.xml\n\n# Sitemap dla wyszukiwarek\nSitemap: https://kamilpaleta3-web.github.io/-tajemnice-dolnego-slaska./sitemap.xml\n
