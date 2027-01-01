@@ -25,7 +25,7 @@ const toggle=document.querySelector('.menu-toggle');const nav=document.querySele
   banner.setAttribute('aria-label','Ustawienia prywatności');
   banner.style.cssText='position:fixed;z-index:9999;left:16px;right:16px;bottom:16px;max-width:760px;margin:auto;background:#151c1e;color:#f3f0e8;padding:20px;border:1px solid #bd6d4e;box-shadow:0 8px 32px #0005;font:14px/1.6 Arial,sans-serif';
   const text=document.createElement('p');
-  text.textContent='Używamy Google Analytics do anonimowej w ujęciu statystycznym analizy odwiedzin i korzystania z portalu. Narzędzie uruchomi się dopiero po Twojej zgodzie. Możesz odmówić bez wpływu na korzystanie ze strony. Szczegóły znajdziesz w Polityce prywatności.';
+  text.textContent='Używamy Google Analytics do statystycznej analizy odwiedzin i korzystania z portalu. Narzędzie uruchomi się dopiero po Twojej zgodzie. Możesz odmówić bez wpływu na korzystanie ze strony. Szczegóły znajdziesz w Polityce prywatności.';
   text.style.margin='0 0 14px';
   const actions=document.createElement('div');
   actions.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
